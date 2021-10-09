@@ -3,7 +3,7 @@ Welcome to the Triolingo wiki!
 
 [live-demo](not available yet)
 
-## [Background and Overview](https://github.com/dannyjwpark/Triolingo/wiki/Background-and Overview)
+## [Background and Overview](https://github.com/dannyjwpark/Triolingo/wiki/Background-and-Overview)
 
 ## [Functionality and MVP](https://github.com/masacheung/Triolingo/wiki/Functionality-and-MVP)
 
