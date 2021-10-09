@@ -9,4 +9,4 @@ Welcome to the Triolingo wiki!
 
 ## [Technologies and Technical Challenges]
 
-## [Group Members and Work Breakdown]
+## [Group Members and Work Breakdown]('https://github.com/masacheung/Triolingo/wiki/Group-Members-and-Work-Breakdown')
