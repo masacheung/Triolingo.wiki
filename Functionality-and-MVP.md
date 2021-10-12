@@ -3,7 +3,7 @@
 - For each chosen vocabulary, a flashcard will be generated with the following information:
   * definition
   * example sentence
-  * synonym/antonym
+  * synonym
   * pronunciation (via audio player)
 
 ## Deck of flashcards
