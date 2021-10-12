@@ -9,8 +9,8 @@
 ## Deck of flashcards
 - Deck of flashcards will be rendered after each individual search/save of a flashcard
 
-## Sharing flashcard deck accesses with friends
-- Any registered user can be added as a friend and share access to his/her flashcard deck
+## Flashcard deck can be accessed publicly
+- Any registered user can access other users' flashcard deck
 
 ## Audio player for pronunciation
 - On the back of a flashcard, an audio player will be added that plays a vocabulary's pronunciation
