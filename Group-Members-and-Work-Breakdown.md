@@ -30,7 +30,9 @@
 
 ### 10/12/21 Tuesday
 - session form divided into 2 seprate frontend forms: login & signup
+- frontend forms for flashcard
 - dictionary api implementation on main page
+- instruction page
 
 ### 10/13/21 Wednesday
 
