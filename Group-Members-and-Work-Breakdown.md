@@ -11,3 +11,27 @@
 
 
 ## Work Breakdown
+
+### 10/11/21 Monday
+- backend models and validations establishments on users & cards
+- user routings
+  - /current (for authenticating current user)
+  - /signup (for signing up a new user with username & password)
+  - /login (for logging in an existing user)
+- cards routing
+  - / (for indexing all flashcards & posting a new flashcard)
+  - /:id (for an individual card showing)
+
+- frontend model created with React
+  - main page for all flashcards
+  - team page for developers profiles
+  - splash page greeting page
+  - universal navbar with different components based on session state
+
+### 10/12/21 Tuesday
+- session form divided into 2 seprate frontend forms: login & signup
+- dictionary api implementation on main page
+
+### 10/13/21 Wednesday
+
+### 10/14/21 Thursday
