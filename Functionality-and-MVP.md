@@ -21,21 +21,19 @@
 * Logged in users can create deck
 * Logged in users can see the flash cards in their deck
 
-## 5. Production REAMDE
-
-## Rendering a flashcard for chosen vocabularies
-- A user can search and choose the vocabulary of their interests. 
-- For each chosen vocabulary, a flashcard will be generated with the following information:
+## 5.Flash Cards Details
+* Users can search the vocabulary of their interests
+* Will generated 
   * definition
   * example sentence
   * synonym
   * pronunciation (via audio player)
 
-## Deck of flashcards
-- Deck of flashcards will be rendered after each individual search/save of a flashcard
+## 6. Audio player for pronunciation
+- On the back of a flashcard, an audio player will be added that plays a vocabulary's pronunciation
 
-## Flashcard deck can be accessed publicly
-- Any registered user can access other users' flashcard deck
+## 7. Production REAMDE
+
 
 ## Audio player for pronunciation
 - On the back of a flashcard, an audio player will be added that plays a vocabulary's pronunciation
