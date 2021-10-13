@@ -37,7 +37,3 @@
 - On the back of a flashcard, an audio player will be added that plays a vocabulary's pronunciation
 
 ## 8. Production REAMDE
-
-
-## Audio player for pronunciation
-- On the back of a flashcard, an audio player will be added that plays a vocabulary's pronunciation
