@@ -22,9 +22,10 @@
 * Logged in users can see the flash cards in their deck
 
 ## 5. Discussion Board
-* Users can share their idea and discussion with other users
+* Users can share their idea
+* Users can discussion with other users
 
-## 5.Flash Cards Details
+## 6.Flash Cards Details
 * Users can search the vocabulary of their interests
 * Will generated 
   * definition
@@ -32,10 +33,10 @@
   * synonym
   * pronunciation (via audio player)
 
-## 6. Audio player for pronunciation
+## 7. Audio player for pronunciation
 - On the back of a flashcard, an audio player will be added that plays a vocabulary's pronunciation
 
-## 7. Production REAMDE
+## 8. Production REAMDE
 
 
 ## Audio player for pronunciation
