@@ -21,6 +21,9 @@
 * Logged in users can create deck
 * Logged in users can see the flash cards in their deck
 
+## 5. Discussion Board
+* Users can share their idea and discussion with other users
+
 ## 5.Flash Cards Details
 * Users can search the vocabulary of their interests
 * Will generated 
