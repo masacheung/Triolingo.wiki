@@ -35,5 +35,11 @@
 - instruction page
 
 ### 10/13/21 Wednesday
+- cards rendering and styling
+- decks rendering and styling
+- backend configurations on passport and userid trackings on post-api calls
+- messaging feature for users to chat
+- audio players for each cards if links are provided by the api
 
 ### 10/14/21 Thursday
+- api cors issue when logged in : needs configuration 
