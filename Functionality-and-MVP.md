@@ -15,6 +15,7 @@
 ## 3. Flash Cards
 * Logged in users can create flash cards
 * Logged in users will see all the flash cards
+* Logged in users can edit their cards
 
 ## 4. Card Deck
 * Logged in users can create deck
@@ -24,7 +25,7 @@
 * Users can share their idea
 * Users can discussion with other users
 
-## 6.Flash Cards Details
+## 6.Dictionary
 * Users can search the vocabulary of their interests
 * Will generated 
   * definition
@@ -33,6 +34,6 @@
   * pronunciation (via audio player)
 
 ## 7. Audio player for pronunciation
-- On the back of a flashcard, an audio player will be added that plays a vocabulary's pronunciation
+* an audio player will be added that plays a vocabulary's pronunciation
 
 ## 8. Production REAMDE
