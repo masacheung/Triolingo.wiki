@@ -21,16 +21,17 @@
 * Logged in users can create deck
 * Logged in users can see the flash cards in their deck
 
-## 5. Discussion Board
-* Users can share their idea
-* Users can discussion with other users
-
-## 6.Dictionary
-* Users can search the vocabulary of their interests can also save the card
+## 5.Dictionary
+* Users can search the vocabulary of their interests
 * Will generated 
   * definition
   * synonym
   * pronunciation (via audio player)
+* Allow user to create the card with above information
+
+## 6. Discussion Board
+* Users can share their idea
+* Users can discussion with other users
 
 ## 7. Audio player for pronunciation
 * an audio player will be added that plays a vocabulary's pronunciation
