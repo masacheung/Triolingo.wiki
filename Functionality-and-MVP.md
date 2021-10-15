@@ -15,7 +15,7 @@
 ## 3. Flash Cards
 * Logged in users can create flash cards
 * Logged in users will see all the flash cards
-* Logged in users can edit their cards
+* Logged in users can edit their own cards
 
 ## 4. Card Deck
 * Logged in users can create deck
