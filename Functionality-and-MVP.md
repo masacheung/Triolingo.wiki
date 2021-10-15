@@ -26,10 +26,9 @@
 * Users can discussion with other users
 
 ## 6.Dictionary
-* Users can search the vocabulary of their interests
+* Users can search the vocabulary of their interests can also save the card
 * Will generated 
   * definition
-  * example sentence
   * synonym
   * pronunciation (via audio player)
 
